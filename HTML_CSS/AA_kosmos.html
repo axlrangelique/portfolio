@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Infrastructure KOSMOS.LAN – Portfolio BTS SIO – Ton Prénom</title>
+  <meta name="description" content="Infrastructure Active Directory sous VMware">
+  <link rel="stylesheet" href="style.css">
+  <!-- <script src="script.js" defer></script> -->
+</head>
+<body>
+
+  <header class="nav">
+    <div class="conteneur">
+      <a href="index.html" class="logo">Ton<span>Prénom</span></a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a class="lien" href="AA_homepage.html">Accueil</a></li>
+          <li><a class="lien" href="AA_homepage.html#parcours">Parcours</a></li>
+          <li><a class="lien" href="AA_realisations.html" aria-current="page">Réalisations</a></li>
+          <li><a class="lien" href="AA_veille.html">Veille</a></li>
+          <li><a class="lien" href="AA_contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="entete-page">
+      <div class="conteneur">
+        <span class="fil-ariane"><a href="AA_homepage.html">Accueil</a> › <a href="AA_realisations.html">Réalisations</a> › KOSMOS.LAN</span>
+        <h1>Infrastructure Active Directory sous VMware</h1>
+        <p>Mise en place d'un domaine KOSMOS.LAN sur deux réseaux interconnectés, avec les services d'annuaire, de nommage et d'adressage.</p>
+        <div class="infos">
+          <span><strong>Statut :</strong> en cours</span>
+          <span><strong>Environnement :</strong> VMware</span>
+          <span><strong>Période :</strong> [à compléter]</span>
+        </div>
+      </div>
+    </div>
+
+    <section>
+      <div class="conteneur detail">
+
+        <h2>Contexte et besoin</h2>
+        <p>Cette réalisation reproduit sous VMware une infrastructure d'entreprise étudiée sur un schéma Packet Tracer : deux réseaux locaux, un routeur central, et des services réseau répartis sur plusieurs serveurs. [Ajoute ici le contexte fourni par ton enseignant ou ton scénario d'entreprise.]</p>
+
+        <h2>Architecture</h2>
+        <p>Les deux réseaux (<code>172.16.0.0/16</code> et <code>192.168.10.0/24</code>) sont reliés par un unique routeur <strong>R0</strong> sous Debian 13, qui dispose aussi d'une carte NAT pour l'accès à Internet.</p>
+        <div class="tableau-wrap tableau-aere">
+          <table>
+            <thead><tr><th>Machine</th><th>Rôle</th><th>Adresse IP</th></tr></thead>
+            <tbody>
+              <tr><td>SRV DNS</td><td>Serveur DNS</td><td class="mono">172.16.0.1</td></tr>
+              <tr><td>SRV DHCP</td><td>Serveur DHCP</td><td class="mono">172.16.0.2</td></tr>
+              <tr><td>SRV ADDS</td><td>Contrôleur de domaine</td><td class="mono">172.16.0.3</td></tr>
+              <tr><td>SRV BASCUL</td><td>Basculement DHCP / DNS</td><td class="mono">192.168.10.1</td></tr>
+              <tr><td>R0 (côté LAN 1)</td><td>Passerelle</td><td class="mono">172.16.255.254</td></tr>
+              <tr><td>R0 (côté LAN 2)</td><td>Passerelle</td><td class="mono">192.168.10.254</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:1rem">Un relais DHCP permet aux clients du second réseau d'obtenir leur adresse depuis le serveur du premier.</p>
+        <div class="emplacement">Schéma de l'infrastructure à ajouter ici (image)</div>
+
+        <h2>Technologies utilisées</h2>
+        <ul>
+          <li>VMware pour la virtualisation</li>
+          <li>Debian 13 pour le routeur (routage et NAT)</li>
+          <li>Active Directory Domain Services, DNS et DHCP (avec basculement)</li>
+          <li>PowerShell pour l'automatisation</li>
+        </ul>
+
+        <h2>Étapes de réalisation</h2>
+        <ul>
+          <li>Création des machines virtuelles et des réseaux virtuels</li>
+          <li>Configuration du routeur R0 : routage entre les deux LAN et NAT</li>
+          <li>Installation du DNS, du DHCP et de l'annuaire Active Directory sur des serveurs distincts</li>
+          <li>Mise en place du relais DHCP et du basculement</li>
+          <li>Jonction des serveurs et des clients au domaine</li>
+          <li>Serveur de fichiers avec dossiers personnels rattachés automatiquement aux comptes</li>
+          <li>Script PowerShell de création d'utilisateur (unité d'organisation, groupe, dossier personnel partagé, lecteur réseau à la connexion)</li>
+          <li>Installation de GLPI pour le suivi des incidents</li>
+        </ul>
+        <div class="note">Page à jour de l'avancement : coche ou supprime les étapes selon ce qui est réellement terminé, et ajoute des captures d'écran pour chacune.</div>
+
+        <h2>Difficultés rencontrées</h2>
+        <p>Une difficulté notable : l'événement DNS 4013, qui indique que le serveur DNS attend la fin de la synchronisation initiale de l'annuaire avant de répondre. [Décris ici la cause trouvée et la solution appliquée.]</p>
+
+        <h2>Résultat et compétences mobilisées</h2>
+        <p>[Ce qui fonctionne aujourd'hui, comment tu l'as vérifié (tests, captures).]</p>
+        <ul>
+          <li>Administrer les systèmes et les services réseau</li>
+          <li>Gérer un annuaire et les accès des utilisateurs</li>
+          <li>Automatiser des tâches d'administration</li>
+          <li>Documenter une infrastructure</li>
+        </ul>
+
+        <h2>Documentation</h2>
+        <p>Le document détaillé de cette réalisation : tu peux le lire directement ici ou le télécharger.</p>
+        <div class="pdf-bloc">
+          <div class="pdf-barre">
+            <span class="nom">Documentation technique – KOSMOS.LAN</span>
+            <span class="actions">
+              <a class="bouton vide petit" href="Docs/documentation-kosmos.pdf" target="_blank" rel="noopener">Ouvrir dans un onglet</a>
+              <a class="bouton plein petit" href="Docs/documentation-kosmos.pdf" download>Télécharger</a>
+            </span>
+          </div>
+          <object data="Docs/documentation-kosmos.pdf#view=FitH" type="application/pdf" aria-label="Documentation technique KOSMOS.LAN (PDF)">
+            <div class="pdf-secours">
+              <p>Ton navigateur n'affiche pas les PDF directement dans la page.</p>
+              <a class="bouton plein petit" href="Docs/documentation-kosmos.pdf" download>Télécharger le PDF</a>
+            </div>
+          </object>
+        </div>
+
+        <a class="retour" href="AA_realisations.html">← Retour aux réalisations</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="conteneur">
+      <span>© 2026 Ton Prénom – BTS SIO</span>
+      <span>Portfolio réalisé pour l'épreuve E5</span>
+    </div>
+  </footer>
+
+</body>
+</html>

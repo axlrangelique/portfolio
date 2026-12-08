@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio BTS SIO – Ton Prénom</title>
+  <meta name="description" content="Portfolio professionnel BTS SIO – épreuve E5">
+  <link rel="stylesheet" href="style.css">
+  <!-- Quand tu seras prêt pour le JS : <script src="script.js" defer></script> -->
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav">
+    <div class="conteneur">
+      <a href="index.html" class="logo">Ton<span>Prénom</span></a>
+      <nav aria-label="Navigation principale">
+        <ul>
+          <li><a class="lien" href="AA_homepage.html.html" aria-current="page">Accueil</a></li>
+          <li><a class="lien" href="#parcours">Parcours</a></li>
+          <li><a class="lien" href="AA_realisations.html">Réalisations</a></li>
+          <li><a class="lien" href="AA_veille.html">Veille</a></li>
+          <li><a class="lien" href="AA_contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+      <div class="conteneur">
+        <div>
+          <span class="etiquette">BTS SIO · Épreuve E5</span>
+          <h1>Bonjour, moi c'est <em>Ton Prénom</em>.</h1>
+          <p class="intro">
+            Étudiant en BTS Services Informatiques aux Organisations. Tu trouveras ici
+            mon parcours, mes réalisations professionnelles et ma veille technologique.
+          </p>
+          <div class="boutons">
+            <a class="bouton plein" href="AA_realisations.html">Voir mes réalisations</a>
+            <a class="bouton vide" href="AA_contact.html">Me contacter</a>
+          </div>
+        </div>
+        <!-- Remplace par ta photo : <img src="photo.jpg" alt="Portrait de ..."> -->
+        <div class="portrait" role="img" aria-label="Emplacement de la photo">Ta photo ici</div>
+      </div>
+    </section>
+
+    <!-- ===== Parcours ===== -->
+    <section id="parcours">
+      <div class="conteneur">
+        <div class="titre-section reveal">
+          <h2>Parcours</h2>
+          <p>Ma formation et mes expériences.</p>
+        </div>
+
+        <div class="deux-colonnes">
+          <div class="reveal">
+            <h3>Formation</h3>
+            <ol class="frise">
+              <li>
+                <span class="date">2025 – 2027 [à compléter]</span>
+                <h4>BTS Services Informatiques aux Organisations</h4>
+                <p>Option [SISR / SLAM] · [Nom de l'établissement, ville]. Réseaux, systèmes, administration, support et bases de cybersécurité.</p>
+              </li>
+              <li>
+                <span class="date">[Année]</span>
+                <h4>[Diplôme précédent]</h4>
+                <p>[Établissement, ville]</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="reveal">
+            <h3>Expériences et engagements</h3>
+            <ol class="frise">
+              <li>
+                <span class="date">[Période]</span>
+                <h4>Vice-président d'une association de musique</h4>
+                <p>[Missions : organisation d'événements, gestion d'équipe, communication…]</p>
+              </li>
+              <li>
+                <span class="date">[Période]</span>
+                <h4>Serveur en restauration</h4>
+                <p>[Missions : accueil et conseil des clients, travail en équipe, gestion du rythme en service…]</p>
+              </li>
+              <li>
+                <span class="date">[Période]</span>
+                <h4>[Stage / alternance en informatique]</h4>
+                <p>[Entreprise, missions, outils utilisés]</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Réalisations (aperçu) ===== -->
+    <section class="fond-alt">
+      <div class="conteneur">
+        <div class="titre-section reveal">
+          <h2>Mes réalisations</h2>
+          <p>Un aperçu de mes situations professionnelles.</p>
+        </div>
+
+        <div class="grille">
+          <article class="carte reveal">
+            <span class="badge teal">Infrastructure</span>
+            <h3>Infrastructure Active Directory sous VMware</h3>
+            <p>Deux réseaux reliés par un routeur Debian, avec les services AD, DNS et DHCP du domaine KOSMOS.LAN.</p>
+            <a class="plus" href="AA_kosmos.html">Voir le détail →</a>
+          </article>
+
+          <article class="carte reveal">
+            <span class="badge bleu">Réseau</span>
+            <h3>Titre de la réalisation 2</h3>
+            <p>Courte description : contexte, objectif et technologies utilisées.</p>
+            <a class="plus" href="AA_realisations.html">Voir le détail →</a>
+          </article>
+
+          <article class="carte reveal">
+            <span class="badge mauve">Support</span>
+            <h3>Titre de la réalisation 3</h3>
+            <p>Courte description : contexte, objectif et technologies utilisées.</p>
+            <a class="plus" href="AA_realisations.html">Voir le détail →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Compétences ===== -->
+    <section>
+      <div class="conteneur">
+        <div class="titre-section reveal">
+          <h2>Compétences</h2>
+          <p>Les technologies et domaines que je pratique.</p>
+        </div>
+
+        <div class="competences reveal">
+          <span>Active Directory</span>
+          <span>DNS / DHCP</span>
+          <span>Virtualisation</span>
+          <span>Linux (Debian)</span>
+          <span>Windows Server</span>
+          <span>Réseaux</span>
+          <span>Support utilisateur</span>
+          <span>Cybersécurité</span>
+        </div>
+
+        <div class="tableau-wrap reveal" style="margin-top:2rem">
+          <table>
+            <thead><tr><th>Domaine</th><th>Compétences</th><th>Outils</th></tr></thead>
+            <tbody>
+              <tr><td>Systèmes</td><td>Installation, administration, gestion des utilisateurs</td><td>Windows Server, Debian, PowerShell</td></tr>
+              <tr><td>Réseaux</td><td>Adressage IP, routage, services réseau</td><td>Packet Tracer, DNS, DHCP, NAT</td></tr>
+              <tr><td>Annuaire</td><td>Domaine, comptes, unités d'organisation</td><td>Active Directory</td></tr>
+              <tr><td>Virtualisation</td><td>Création et interconnexion de machines virtuelles</td><td>VMware</td></tr>
+              <tr><td>Support</td><td>Suivi des incidents, assistance aux utilisateurs</td><td>GLPI [à compléter]</td></tr>
+              <tr><td>Sécurité</td><td>Bonnes pratiques de base</td><td>[à compléter]</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p style="margin-top:1.5rem"><a class="bouton plein" href="cv.pdf">Télécharger mon CV</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Veille (aperçu) ===== -->
+    <section class="fond-alt">
+      <div class="conteneur">
+        <div class="titre-section reveal">
+          <h2>Veille technologique</h2>
+          <p>Les sujets que je suis régulièrement.</p>
+        </div>
+
+        <div class="grille">
+          <article class="carte reveal">
+            <span class="badge ocre">Thème</span>
+            <h3>Sujet de ma veille</h3>
+            <p>Pourquoi ce sujet, quelles sources, comment je me tiens informé.</p>
+            <a class="plus" href="AA_veille.html">Lire la suite →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Pied de page ===== -->
+  <footer>
+    <div class="conteneur">
+      <span>© 2026 Ton Prénom – BTS SIO</span>
+      <span>Portfolio réalisé pour l'épreuve E5</span>
+    </div>
+  </footer>
+
+</body>
+</html>
